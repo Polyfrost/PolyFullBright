@@ -216,11 +216,11 @@ val validateChangelog = tasks.register("validateChangelog") {
     }
 }
 
-tasks.publishMods.configure {
+val publishEnabled = sc.current.parsed < "1.21.1"
+
+tasks.matching { it.name in setOf("publishMods", "publishModrinth", "publishCurseforge") }.configureEach {
     dependsOn(validateChangelog)
-}
-tasks.matching { it.name == "publishModrinth" || it.name == "publishCurseforge" }.configureEach {
-    dependsOn(validateChangelog)
+    enabled = publishEnabled
 }
 
 publishMods {

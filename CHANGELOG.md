@@ -1,3 +1,6 @@
+## 1.1.3
+- Fixed stale 1.8.9 light outside the lightmap
+
 ## 1.1.2
 - Updated to OneConfig 1.8.0
 
