@@ -9,7 +9,7 @@ PolyFullBright lights up the whole world, so caves and nights are never dark. It
 ## Supported versions
 
 - Minecraft 1.8.9 on Ornithe.
-- Minecraft 1.21.1-26.3 on Fabric.
+- Minecraft 1.21.1, 1.21.11, and 26.1-26.3 on Fabric.
 
 PolyFullBright needs [OneConfig](https://modrinth.com/mod/oneconfig) and Fabric Language Kotlin.
 
